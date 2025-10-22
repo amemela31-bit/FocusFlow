@@ -1,5 +1,6 @@
 //Ayanda is doing this
 
+
 export const getAllRewards = async (req, res) => {
     res.send('get all rewards')
 }
